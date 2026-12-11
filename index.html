@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101018">
+  <title>NOVIX Novelas — Resumos e histórias</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#"><span class="marca-icone">N</span><span>NOVIX <b>NOVELAS</b></span></a>
+    <nav><a href="#inicio">Início</a><a href="#catalogo">Novelas</a><a href="#sobre">Sobre</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-conteudo">
+        <span class="etiqueta">SEU GUIA DE NOVELAS</span>
+        <h1>As histórias que<br><em>prendem você.</em></h1>
+        <p>Conheça as tramas, os personagens e os grandes acontecimentos das novelas.</p>
+        <a class="botao" href="#catalogo">Explorar novelas <span>→</span></a>
+      </div>
+      <div class="hero-arte" aria-hidden="true"><div class="disco">NOVIX<br><small>NOVELAS</small></div></div>
+    </section>
+
+    <section class="catalogo" id="catalogo">
+      <div class="secao-topo">
+        <div><span class="etiqueta">CATÁLOGO</span><h2>Escolha uma novela</h2></div>
+        <span class="contador" id="contador"></span>
+      </div>
+      <div class="filtros">
+        <label class="busca"><span>⌕</span><input id="pesquisa" type="search" placeholder="Buscar novela ou personagem..." aria-label="Buscar novela ou personagem"></label>
+        <select id="filtro-genero" aria-label="Filtrar por gênero">
+          <option value="Todas">Todos os gêneros</option>
+          <option value="Drama">Drama</option>
+          <option value="Romance">Romance</option>
+          <option value="Comédia">Comédia</option>
+          <option value="Aventura">Aventura</option>
+        </select>
+      </div>
+      <div class="grade" id="grade"></div>
+      <p class="vazio" id="vazio" hidden>Nenhuma novela encontrada. Tente outra busca.</p>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <span class="etiqueta">SOBRE O NOVIX</span>
+      <h2>Relembre. Descubra. Acompanhe.</h2>
+      <p>Um espaço feito para quem gosta de novelas. Aqui você encontra sinopses e resumos gerais das histórias. O conteúdo é informativo e não substitui a exibição oficial das obras.</p>
+    </section>
+  </main>
+
+  <footer><a class="marca" href="#"><span class="marca-icone">N</span><span>NOVIX <b>NOVELAS</b></span></a><span>© 2026 NOVIX — Feito para fãs de novelas.</span></footer>
+
+  <dialog id="detalhe">
+    <button class="fechar" id="fechar" aria-label="Fechar">×</button>
+    <span class="etiqueta" id="modal-genero"></span>
+    <h2 id="modal-titulo"></h2>
+    <p class="modal-ano" id="modal-ano"></p>
+    <p id="modal-resumo"></p>
+    <div class="personagens"><strong>Personagens em destaque</strong><p id="modal-personagens"></p></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
